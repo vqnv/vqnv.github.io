@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Saf's Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <h1 class="name">Hi, I'm Safiullah Nasim! 👋</h1>
+    <p class="para">
+      I'm currently an Electrical Engineering student at UW and have been programming since I was 13 (big nerd… I get it).
+      I love to keep myself busy with extracurriculars, volunteering, and work stuff. I have lots of fun
+      with computers and math through contests, hackathons, and personal projects.
+    </p>
+    <p class="p2">
+      Feel free to hit me up on my socials, or take a look at my resume! 🙃
+    </p>
+    <div class="logo-content">
+      <a href="https://discord.com/users/727761150972002325"><button class="icon-button"><img src="discord.png" alt="Discord" /></button></a>
+      <a href="https://www.instagram.com/saf.n18/"><button class="icon-button"><img src="instagram.png" alt="Instagram" /></button></a>
+      <a href="https://www.snapchat.com/add/saf.n17?share_id=TOAp3U3P5X0&locale=en-CAhttps://www.snapchat.com/add/saf.n17?share_id=TOAp3U3P5X0&locale=en-CA"><button class="icon-button"><img src="snapchat.png" alt="Snapchat" /></button></a>
+      <a href="JobResume.pdf"><button class="icon-button"><img src="resume.png" alt="Resume" /></button></a>
+      <a href="https://www.linkedin.com/in/safiullah-nasim-4a40a32a9/"><button class="icon-button"><img src="linkedin.png" alt="Linkedin" /></button></a>
+    </div>
+    <a href="#projects" class="scroll-down">Scroll to Projects</a>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects" id="projects">
+    <h2>My Projects 🎥</h2>
+    <div class="portfolio-pdf">
+      <a href="Portfolioprojects.pdf" target="_blank">📄 View Full Portfolio PDF</a>
+    </div>
+    <div class="project-grid">
+      <!-- Line Follower -->
+      <div class="project-card" 
+           data-title="Line Follower Robot"
+           data-video="https://www.youtube.com/embed/cN8zcZhuzwk?si=tYLZGai44_rjKksr"
+           data-q1="Why did I build this robot?"
+           data-q2="What part of the process was the most fun?"
+           data-q3="What did this project teach me about combining mechanics and electronics?"
+           data-answer1="I have always been fascinated by how machines move, especially cars and robots, and how electronics can control motion in the real world. I wanted to see how microcontrollers and sensors could work together to make a robot navigate a track on its own. Building this project let me experiment with motor control, sensor calibration, and mechanical balance, all in one small, hands-on system. It was exciting to watch something I built start making decisions on its own and actually follow the line reliably."
+           data-answer2="I really enjoyed the testing process, tweaking the motors to make smoother turns, adjusting the chassis balance, and fine-tuning the sensors. It was satisfying to see how small changes could improve the robot's performance and make it follow the track more accurately. I also enjoyed testing the PCB and making sure all the connections worked reliably while watching the robot react to the track in real time."
+           data-answer3="I learned a lot about how mechanics and electronics need to work together to make a system function reliably. Calibrating sensors, balancing mechanical components, and troubleshooting electrical issues taught me how small changes in one part can affect the other. I also gained experience in combining programming logic with physical systems, which showed me the importance of coordinating software and hardware so the robot can make decisions and move accurately."
+           data-image1="linething.jpg"
+           data-image2="linefollow.png">
+        <iframe src="https://www.youtube.com/embed/cN8zcZhuzwk?si=tYLZGai44_rjKksr" frameborder="0" allowfullscreen></iframe>
+        <h3>Line Follower Robot</h3>
+        <ul>
+          <li>Calibrated dual-DC motor drive for smoother turns and stable motion</li>
+          <li>Assembled PCB and wired dual photoresistor sensors</li>
+          <li>Tested ~15 runs to achieve 95% track accuracy</li>
+        </ul>
+      </div>
+
+      <!-- InfraRacer -->
+      <div class="project-card" 
+           data-title="Saf-Mobile – Arduino Car"
+           data-video="https://www.youtube.com/embed/Jhd58UX1a1Y?si=50PjCct7NwzyAAGO"
+           data-q1="What inspired me to create a fully functional remote-controlled car?"
+           data-q2="What was the most memorable part of assembling and troubleshooting the car?"
+           data-q3="What failures or blown components ended up teaching me the most?"
+           data-answer1="I was inspired by my engineering technology teacher, Andrew Wilson, who showed me how rewarding it is to turn ideas into real-world projects. I wanted to challenge myself with something that combined electronics, programming, and mechanical design in a way I hadn’t done before. Building a small vehicle pushed me to learn how Arduino works, how to control motors with PWM, and how to design custom parts in Fusion 360 that actually fit together. It was exciting to take a simple idea of a remote-controlled car and turn it into a physical, functioning machine where every wire, motor, and 3D-printed part mattered."
+           data-answer2="The most memorable part was seeing the car finally come together and work after all the trial and error. Figuring out how to fit all the components snugly, test the wiring, and make small adjustments to improve responsiveness was challenging but incredibly satisfying. Each mistake or unexpected behavior, like motors not responding correctly, became a moment to learn and improve, and watching the car drive smoothly after all that effort was unforgettable."
+           data-answer3="One of the biggest lessons came from accidentally blowing the main switch because I had the polarity reversed. It was frustrating in the moment, but it really taught me to double-check connections and think through how the electronics and mechanics interact. There were other times when motors acted unpredictably or the car didn’t respond as expected, and each mistake forced me to troubleshoot carefully. Figuring out how to fix everything and finally getting the car to drive smoothly after all the trial and error felt really satisfying."
+           data-image1="anothacar.png"
+           data-image2="goodcar.png">
+        <iframe src="https://www.youtube.com/embed/Jhd58UX1a1Y?si=50PjCct7NwzyAAGO" frameborder="0" allowfullscreen></iframe>
+        <h3>Saf-Mobile – Arduino Car</h3>
+        <ul>
+          <li>IR remote-controlled motion with PWM motor speed control</li>
+          <li>Engineered and printed custom chassis parts to ensure each component stayed perfectly aligned</li>
+          <li>Troubleshot and optimized responsiveness through iterative testing</li>
+        </ul>
+      </div>
+
+      <!-- PCB LED -->
+      <div class="project-card" 
+           data-title="PCB LED Controller"
+           data-video="https://www.youtube.com/embed/Y5EdU2NpqEo?si=Q4XK6U5mt8_3mYKk"
+           data-q1="Which techniques or habits from this project will I carry into future electronics builds?"
+           data-q2="Were there any surprising challenges when soldering or testing the circuit?"
+           data-q3="How did troubleshooting the PCB change the way I approach electronics projects?"
+           data-answer1="Working on this PCB really showed me how important the design process is for electronics projects. Planning the schematic, deciding where each component should go, and laying out the traces carefully made testing and troubleshooting much smoother. I learned that thinking ahead about how the circuit will be built and how the signals will flow can prevent a lot of headaches later. Iterating on the layout, making adjustments, and testing each section helped me see how the design directly impacts performance and reliability."
+           data-answer2="I really love soldering, and it’s become one of my favorite parts of electronics. Seeing each LED light up in the sequences I programmed was incredibly satisfying. The real challenge, though, came when there were stray connections or tiny shorts that I couldn’t immediately track down. Testing with a power supply sometimes made the patterns behave unpredictably, which was frustrating at first, but figuring out exactly where the problem was and fixing it made the whole process feel rewarding. Watching the board finally run exactly as intended made all the troubleshooting worth it."
+           data-answer3="Troubleshooting the PCB really changed the way I approach electronics projects. I realized that even small mistakes, like a misaligned trace or a loose connection, can completely throw off a circuit, so I now pay much more attention to planning and double-checking every step. It also taught me to break problems down methodically when something doesn’t work, and to test components individually instead of guessing. Overall, it made me more patient and deliberate, and I now approach new projects with careful preparation and step-by-step verification."
+           data-image1="fab.jpg"
+           data-image2="fab2.jpg">
+        <iframe src="https://www.youtube.com/embed/Y5EdU2NpqEo?si=Q4XK6U5mt8_3mYKk" frameborder="0" allowfullscreen></iframe>
+        <h3>PCB LED Controller</h3>
+        <ul>
+          <li>Fabricated PCB with UV exposure, etching, and soldering 20 components</li>
+          <li>Programmed 5 looping LED sequences with ~100ms timing</li>
+          <li>Debugged leftover traces and connection issues for stable operation</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="projectModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2 id="modalTitle"></h2>
+      <iframe id="modalVideo" src="" frameborder="0" allowfullscreen></iframe>
+      <div class="qa-section">
+        <div class="qa"><div class="question" id="q1"></div><div class="answer" id="answer1"></div></div>
+        <div class="qa"><div class="question" id="q2"></div><div class="answer" id="answer2"></div></div>
+        <div class="qa"><div class="question" id="q3"></div><div class="answer" id="answer3"></div></div>
+      </div>
+      <div class="image-section">
+        <img id="modalImage1" src="" alt="Project Image 1" class="modal-image">
+        <img id="modalImage2" src="" alt="Project Image 2" class="modal-image">
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Smooth scroll
+    document.querySelector('.scroll-down').addEventListener('click', e => {
+      e.preventDefault();
+      document.querySelector('#projects').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    // Modal
+    const modal = document.getElementById('projectModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalVideo = document.getElementById('modalVideo');
+    const q1 = document.getElementById('q1');
+    const q2 = document.getElementById('q2');
+    const q3 = document.getElementById('q3');
+    const ans1 = document.getElementById('answer1');
+    const ans2 = document.getElementById('answer2');
+    const ans3 = document.getElementById('answer3');
+    const modalImage1 = document.getElementById('modalImage1');
+    const modalImage2 = document.getElementById('modalImage2');
+    const closeBtn = document.querySelector('.close');
+
+    document.querySelectorAll('.project-card').forEach(card => {
+      card.addEventListener('click', () => {
+        modal.style.display = 'block';
+        modalTitle.textContent = card.dataset.title;
+        modalVideo.src = card.dataset.video;
+
+        q1.textContent = card.dataset.q1;
+        q2.textContent = card.dataset.q2;
+        q3.textContent = card.dataset.q3;
+
+        ans1.textContent = card.dataset.answer1;
+        ans2.textContent = card.dataset.answer2;
+        ans3.textContent = card.dataset.answer3;
+        modalImage1.src = card.dataset.image1;
+        modalImage2.src = card.dataset.image2;
+      });
+    });
+
+    closeBtn.onclick = () => {
+      modal.style.display = 'none';
+      modalVideo.src = '';
+      modalImage1.src = '';
+      modalImage2.src = '';
+    };
+
+    window.onclick = e => {
+      if(e.target == modal){
+        modal.style.display = 'none';
+        modalVideo.src = '';
+        modalImage1.src = '';
+        modalImage2.src = '';
+      }
+    };
+  </script>
+</body>
+</html>
